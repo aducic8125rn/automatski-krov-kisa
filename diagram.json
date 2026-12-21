@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Uvod u robotiku",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -150, "left": 160, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": -120, "left": 330, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -140, "left": -120, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-led", "id": "led1", "top": -150, "left": -230, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -60, "left": -240, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "pot1:GND", "uno:GND.2", "black", [ "v0" ] ],
+    [ "pot1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v0" ] ],
+    [ "servo1:GND", "uno:GND.2", "black", [ "v0" ] ],
+    [ "servo1:V+", "uno:5V", "red", [ "v0" ] ],
+    [ "servo1:PWM", "uno:9", "orange", [ "v0" ] ],
+    [ "bz1:1", "uno:GND.1", "black", [ "v0" ] ],
+    [ "bz1:2", "uno:8", "purple", [ "v0" ] ],
+    [ "r1:1", "uno:7", "gold", [ "v0" ] ],
+    [ "r1:2", "led1:A", "gold", [ "v0" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
