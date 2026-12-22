@@ -9,16 +9,15 @@ Ideja: YouTube Short „Rain Detector Project" (eazytronic), https://www.youtube
 
 Projekat su **zajedno, u paru** radile:
 
-- **Anja Petrovic**, 82/2025 RN
-- **Andrea Ducic**, 81/2025 RN
-
-Sve faze (povezivanje komponenti, kalibracija senzora, pisanje i testiranje koda, izrada makete i krova od lepeze, GitHub dokumentacija) radile su zajedno.
+- **Anja Petrović (82/2025 RN):** izrada makete kuće i krova od papirne lepeze (crtanje, sečenje, lepljenje).
+- **Andrea Dučić (81/2025 RN):** prezentacija, Wokwi simulacija i postavljanje projekta na GitHub.
+- **Zajednički:** povezivanje Arduina (senzor vode, servo, zujalica i LED na breadboard-u) i pisanje programa.
 
 ## Maketa i demonstracija
 
 Kartonska kuća sa krovom od papirne lepeze koju pokreće servo motor. Senzor vode je pored makete.
 
-| Krov otvoren (kiša) | Krov zatvoren (suvo) |
+| Krov zatvoren (suvo) | Krov otvoren (kiša) |
 |---|---|
 | ![Krov otvoren](krov-otvoren.jpg) | ![Krov zatvoren](krov-zatvoren.jpg) |
 
